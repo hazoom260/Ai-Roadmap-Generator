@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learning Roadmap Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🗺️ AI Learning Roadmap Generator</h1>
+            <p>Enter your learning goal and get a personalized roadmap!</p>
+        </header>
+
+        <div class="input-section">
+            <input type="text" id="goalInput" placeholder="e.g., Learn Machine Learning, Become a Full-Stack Developer" />
+            <button id="generateBtn" onclick="generateRoadmap()">Generate Roadmap ✨</button>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Generating your personalized roadmap...</p>
+        </div>
+
+        <div id="roadmapContainer" class="roadmap-container hidden">
+            <div class="roadmap-header">
+                <h2>Your Learning Roadmap</h2>
+                <button onclick="saveRoadmap()" class="save-btn">💾 Save Roadmap</button>
+            </div>
+            <div id="roadmapContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
